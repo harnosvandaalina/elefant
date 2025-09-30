@@ -1,0 +1,44 @@
+body {
+  background-image: url(kepek/hatterem3.jpg);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 14px;
+  color: #272f32;
+}
+h1 {
+  border-bottom: #272f32 solid 2px;
+}
+h1,
+h2 {
+  font-size: 20pt;
+  text-transform: uppercase;
+  font-family: "Showcard Gothic", Arial, sans-serif;
+  letter-spacing: 2pt;
+}
+p {
+  text-align: justify;
+}
+#tarolo {
+  max-width: 600px;
+    margin: auto;
+  background-color: white;
+  padding: 10pt;
+  border: #272f32 4px double;
+}
+
+img {
+  margin: 0 10px 10px 10px;
+  border: 1pt solid gray;
+  padding: 2px;
+}
+
+.bal {
+  float: left;
+}
+
+.jobb {
+  float: right;
+}
+
+.clear {
+  clear: both;
+}
